@@ -1,3 +1,6 @@
+# 使用前请根据实际情况修改以下路径
+DATA_PATH = "./data/"  # 原路径: /home/xiao/feeding_dataset/
+
 for p in P04 P05 P06 P07 P08 P09 P10 P11 P12; do
   echo "Auto labeling $p ..."
 
